@@ -18,13 +18,14 @@
 ║    ╚═╝     ╚═╝  ╚═╝╚═╝  ╚══╝   ╚═╝   ╚═╝  ╚═╝                    ║
 ║                                                                  ║
 ║            [ prabinpanta0 ⊕ nefas_dei ]                         ║
-║         Software Engineering Intern · Nepal                      ║
+║                          Poet                                    ║
+║         // Software twerker at home · Nepal                      ║
 ╚══════════════════════════════════════════════════════════════════╝
 ```
 
-<img src="https://img.shields.io/badge/Arch_Linux-KDE-1793d1?style=flat-square&logo=archlinux&logoColor=white&labelColor=0d0d0d" />
-<img src="https://img.shields.io/badge/Uptime-21y_5m-a0a0a0?style=flat-square&labelColor=0d0d0d" />
-<img src="https://img.shields.io/badge/Status-Technical_Consultant_@_Genese_Solution-4a4a4a?style=flat-square&labelColor=0d0d0d" />
+<img src="https://img.shields.io/badge/Arch_Linux-Gnome-1793d1?style=flat-square&logo=archlinux&logoColor=white&labelColor=0d0d0d" />
+<img src="https://img.shields.io/badge/Uptime-21y-a0a0a0?style=flat-square&labelColor=0d0d0d" />
+<img src="https://img.shields.io/badge/Status-ex_Technical_Consultant_@_Genese_Solution-4a4a4a?style=flat-square&labelColor=0d0d0d" />
 <img src="https://img.shields.io/badge/Origin-Lamjung,_Nepal-c8a96e?style=flat-square&labelColor=0d0d0d" />
 
 </div>
@@ -43,11 +44,11 @@
 
 [identity]
 name            = Prabin Panta
-aliases         = prabinpanta0, nefas_dei, PrabinPanta6
+aliases         = prabinpanta0, nefas_dei
 duality         = engineer by logic / artist by shadow
 tagline         = Build things that work. Question things that do.
-role            = Technical Consultant
-employer        = Genese Solution
+Experence       = Technical Consultant
+ex-employer     = Genese Solution
 community       = Krypto-Hashers-Community
 
 [core_principles]
@@ -88,18 +89,19 @@ WARN_004 = Nepal will not wait for the world to notice. Ship anyway.
 ```
 ┌──────────────────── PRABIN-DESKTOP ─────────────────────────┐
 │                                                             │
-│  Role        →  Technical Consultant @ Genese Solution      │
+│  Role        →                                              │
 │  Community   →  Krypto-Hashers-Community                    │
 │  OS          →  Arch Linux (KDE) btw                        │
 │  Shell       →  Zsh  ·  Editor: Neovim  ·  Term: Kitty      │
 │                                                             │
-│  Learning    →  Julia (and whatever else catches fire)      │
+│  Learning    →  C (and whatever else catches fire)          │
 │  Reading     →  Manhwa, novels                              │
+│  Writing     →  Poems                                       │
 │  Watching    →  Anime                                       │
 │  Building    →  Whatever my heart tells me to               │
 │                                                             │
-│  Uptime      →  21 Years, 5 Months                          │
-│  Location    →  Lalitpur, Nepal (from Lamjung)              │
+│  Uptime      →  21 Years                                    │
+│  Location    →  Lamjung, Nepal                              │
 │                                                             │
 └─────────────────────────────────────────────────────────────┘
 ```
@@ -180,7 +182,7 @@ WARN_004 = Nepal will not wait for the world to notice. Ship anyway.
 [![Instagram](https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=c8a96e)](https://www.instagram.com/prabinpanta0/)
 [![nefas\_dei](https://img.shields.io/badge/nefas__dei-0a0a0a?style=for-the-badge&logo=instagram&logoColor=6b3fa0)](https://www.instagram.com/nefas_dei/)
 [![Facebook](https://img.shields.io/badge/Facebook-0a0a0a?style=for-the-badge&logo=facebook&logoColor=c8a96e)](https://www.facebook.com/prabinpanta0)
-[![X](https://img.shields.io/badge/X-0a0a0a?style=for-the-badge&logo=x&logoColor=c8a96e)](https://twitter.com/PrabinPanta6)
+[![X](https://img.shields.io/badge/X-0a0a0a?style=for-the-badge&logo=x&logoColor=c8a96e)](https://twitter.com/PrabinPanta0)
 [![Gmail](https://img.shields.io/badge/Gmail-0a0a0a?style=for-the-badge&logo=gmail&logoColor=c8a96e)](mailto:pantaprabin30@gmail.com)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-0a0a0a?style=for-the-badge&logo=huggingface&logoColor=c8a96e)](https://huggingface.co/prabinpanta0)
 
