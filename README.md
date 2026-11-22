@@ -24,7 +24,7 @@
 ```
 
 <img src="https://img.shields.io/badge/Arch_Linux-Gnome-1793d1?style=flat-square&logo=archlinux&logoColor=white&labelColor=0d0d0d" />
-<img src="https://img.shields.io/badge/Uptime-21y-a0a0a0?style=flat-square&labelColor=0d0d0d" />
+<img src="https://img.shields.io/badge/Uptime-22y-a0a0a0?style=flat-square&labelColor=0d0d0d" />
 <img src="https://img.shields.io/badge/Status-ex_Technical_Consultant_@_Genese_Solution-4a4a4a?style=flat-square&labelColor=0d0d0d" />
 <img src="https://img.shields.io/badge/Origin-Lamjung,_Nepal-c8a96e?style=flat-square&labelColor=0d0d0d" />
 
@@ -100,7 +100,7 @@ WARN_004 = Nepal will not wait for the world to notice. Ship anyway.
 │  Watching    →  Anime                                       │
 │  Building    →  Whatever my heart tells me to               │
 │                                                             │
-│  Uptime      →  21 Years                                    │
+│  Uptime      →  22 Years                                    │
 │  Location    →  Lamjung, Nepal                              │
 │                                                             │
 └─────────────────────────────────────────────────────────────┘
