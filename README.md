@@ -17,93 +17,64 @@
 ║    ██║     ██║  ██║██║ ╚███║   ██║   ██║  ██║                    ║
 ║    ╚═╝     ╚═╝  ╚═╝╚═╝  ╚══╝   ╚═╝   ╚═╝  ╚═╝                    ║
 ║                                                                  ║
-║            [ prabinpanta0 ⊕ nefas_dei ]                         ║
-║                          Poet                                    ║
-║         // Software twerker at home · Nepal                      ║
+║            [ prabinpanta0 ⊕ nefas_dei ]                          ║
+║          Engineer by logic. Poet by shadow.                      ║
+║                                                                  ║
+║              // Independent · Nepal                              ║
 ╚══════════════════════════════════════════════════════════════════╝
 ```
 
-<img src="https://img.shields.io/badge/Arch_Linux-Gnome-1793d1?style=flat-square&logo=archlinux&logoColor=white&labelColor=0d0d0d" />
+<img src="https://img.shields.io/badge/NixOS-5277C3?logo=nixos&logoColor=fff" />
 <img src="https://img.shields.io/badge/Uptime-22y-a0a0a0?style=flat-square&labelColor=0d0d0d" />
-<img src="https://img.shields.io/badge/Status-ex_Technical_Consultant_@_Genese_Solution-4a4a4a?style=flat-square&labelColor=0d0d0d" />
 <img src="https://img.shields.io/badge/Origin-Lamjung,_Nepal-c8a96e?style=flat-square&labelColor=0d0d0d" />
 
 </div>
 
 ---
+## `$ whoami`
+
+I'm Prabin Panta, an independent developer and poet from Nepal.
+I enjoy understanding how things work, breaking down interesting problems, and building things that might be useful.
+My interests wander between systems programming, software development, artificial intelligence, Linux, and creative writing.
+
+Sometimes I write code. Sometimes I write poems. Occasionally, I wonder why I decided to do both.
+
+- **Engineering:** Software, systems, developer tools and experimentation.
+- **Research interests:** Machine learning, artificial intelligence and data technologies.
+- **Creative outlet:** Poetry and short fiction under the name **Nefas Dei**.
+- **Philosophy:** Learn the canon. Understand its limits. Then experiment.
+
 
 ## `/etc/prabinpanta0/principles.conf`
 
 > The system configuration that runs underneath everything else.
 
 ```ini
-# /etc/prabinpanta0/principles.conf
-# Handle: prabinpanta0 | nefas_dei
-# Origin: Nepal (Lamjung)
-# ──────────────────────────────────────────────────────────────────
-
 [identity]
-name            = Prabin Panta
-aliases         = prabinpanta0, nefas_dei
-duality         = engineer by logic / artist by shadow
-tagline         = Build things that work. Question things that do.
-Experence       = Technical Consultant
-ex-employer     = Genese Solution
-community       = Krypto-Hashers-Community
+handle          = prabinpanta0
+creative_alias  = nefas_dei
+origin          = Nepal
 
-[core_principles]
-PRINCIPLE_01    = intentional_creation      # code without purpose is noise
-PRINCIPLE_02    = learn_in_public           # open source is generosity that scales
-PRINCIPLE_03    = iterative_honesty         # complexity earns existence through simplicity
-PRINCIPLE_04    = integrate_shadow          # nefas_dei is the other half of the equation
-PRINCIPLE_05    = curiosity_first           # domain walls are suggestions
-PRINCIPLE_06    = give_beyond_the_ledger    # the ledger is a poor substitute for loyalty
-PRINCIPLE_07    = open_by_default           # knowledge hoarded decays; shared, it compounds
-PRINCIPLE_08    = master_then_subvert       # learn the canon, then violate it on purpose
-PRINCIPLE_09    = code_as_memoir            # write commits like someone will read them
+[principles]
+01 = intentional_creation
+02 = learn_in_public
+03 = iterative_honesty
+04 = curiosity_first
+05 = open_by_default
+06 = master_then_subvert
+07 = code_as_memoir
 
-[runtime_config]
-default_license         = MIT
-preferred_ml_stack      = TensorFlow, scikit-learn, LightGBM, Keras
-model_registry          = HuggingFace (prabinpanta0)
-creative_outlet         = Instagram @nefas_dei
-social_presence         = GitHub > Instagram > LinkedIn > Facebook
-ego_mode                = OFF
-darkness_mode           = contextual        # nefas_dei handles this
+[preferences]
+linux           = NixOS
+shell           = Zsh
+editor          = Neovim
+terminal        = Kitty
+development     = Open Source
 
-[warnings]
-WARN_001 = Do not mistake silence for absence. Lurking precedes building.
-WARN_002 = Vanity metrics are lagging indicators of things that already happened.
-WARN_003 = nefas_dei is not a bug in the system. It is a feature.
-WARN_004 = Nepal will not wait for the world to notice. Ship anyway.
-
-[signature]
-# "Per fas et nefas" — through lawful and unlawful means.
-# That is the full range. That is the point.
-```
-
----
-
-## `$ now --status`
-
-```
-┌──────────────────── PRABIN-DESKTOP ─────────────────────────┐
-│                                                             │
-│  Role        →                                              │
-│  Community   →  Krypto-Hashers-Community                    │
-│  OS          →  Arch Linux (KDE) btw                        │
-│  Shell       →  Zsh  ·  Editor: Neovim  ·  Term: Kitty      │
-│                                                             │
-│  Learning    →  C (and whatever else catches fire)          │
-│  Reading     →  Manhwa, novels                              │
-│  Writing     →  Poems                                       │
-│  Watching    →  Anime                                       │
-│  Building    →  Whatever my heart tells me to               │
-│                                                             │
-│  Uptime      →  22 Years                                    │
-│  Location    →  Lamjung, Nepal                              │
-│                                                             │
-└─────────────────────────────────────────────────────────────┘
+[creative_mode]
+writing         = Poetry, Short Fiction
+pen_name        = Nefas Dei
+motto           = Per fas et nefas
 ```
 
 ---
@@ -122,6 +93,32 @@ WARN_004 = Nepal will not wait for the world to notice. Ship anyway.
 
 ---
 
+## `$ ls ~/projects`
+
+A few things I've been working on:
+
+[Quanta Bond](https://github.com/Nefas-Dei/quanta-bond)
+Linux utility for monitoring and automatic MPTCP endpoint management.
+
+[Shiori](https://github.com/Nefas-Dei/Shiori)
+An open-source reading application.
+
+[Aeth](https://github.com/Nefas-Dei/aeth)
+Shell and systems programming experiments.
+
+More experiments live in my repositories.
+
+## `$ cat interests.txt`
+
+- Systems programming and programming language design.
+- Linux internals, networking and operating systems.
+- Machine learning and intelligent systems.
+- Open-source software.
+- Reading manhwa, novels and technical documentation.
+- Poetry, stories and the occasional existential crisis.
+
+---
+
 ## `$ git log --oneline --graph`
 
 <p align="center">
@@ -131,7 +128,7 @@ WARN_004 = Nepal will not wait for the world to notice. Ship anyway.
 </p>
 
 <details>
-<summary><code>📊 expand metrics</code></summary>
+<summary><code> expand metrics</code></summary>
 
 <br />
 
@@ -178,14 +175,25 @@ WARN_004 = Nepal will not wait for the world to notice. Ship anyway.
 
 <div align="center">
 
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin&logoColor=c8a96e)](https://www.linkedin.com/in/prabinpanta00/)
+[![LinkedIn](https://custom-icon-badges.demolab.com/badge/LinkedIn-0a0a0a?style=for-the-badge&logo=linkedin-white&logoColor=c8a96e)](https://www.linkedin.com/in/prabinpanta00/)
 [![Instagram](https://img.shields.io/badge/Instagram-0a0a0a?style=for-the-badge&logo=instagram&logoColor=c8a96e)](https://www.instagram.com/prabinpanta0/)
 [![nefas\_dei](https://img.shields.io/badge/nefas__dei-0a0a0a?style=for-the-badge&logo=instagram&logoColor=6b3fa0)](https://www.instagram.com/nefas_dei/)
 [![Facebook](https://img.shields.io/badge/Facebook-0a0a0a?style=for-the-badge&logo=facebook&logoColor=c8a96e)](https://www.facebook.com/prabinpanta0)
 [![X](https://img.shields.io/badge/X-0a0a0a?style=for-the-badge&logo=x&logoColor=c8a96e)](https://twitter.com/PrabinPanta0)
 [![Gmail](https://img.shields.io/badge/Gmail-0a0a0a?style=for-the-badge&logo=gmail&logoColor=c8a96e)](mailto:pantaprabin30@gmail.com)
 [![HuggingFace](https://img.shields.io/badge/HuggingFace-0a0a0a?style=for-the-badge&logo=huggingface&logoColor=c8a96e)](https://huggingface.co/prabinpanta0)
+[![Support me on Patreon](https://img.shields.io/badge/Patreon-0a0a0a?logo=patreon&logoColor=white&style=for-the-badge)](https://patreon.com/NefasDei)
 
+
+## `$ support --creator nefas_dei`
+
+If you enjoy my work, you can help me keep creating.
+
+[Buy me a cookie](https://www.patreon.com/NefasDei/posts/buy-me-cookie-178615253) — a little one-time support.
+
+[Become a supporter](https://www.patreon.com/NefasDei) — support my ongoing work.
+
+_No pressure. Reading, sharing and contributing are already appreciated._
 </div>
 
 ---
