@@ -195,6 +195,8 @@ If you enjoy my work, you can help me keep creating.
 
 [Become a supporter](https://www.patreon.com/NefasDei) — support my ongoing work.
 
+Commission a site like [prabinpanta.com.np](https://prabinpanta.com.np) or a small Rust/C++ tool: details at [prabinpanta.com.np/support](https://prabinpanta.com.np/support).
+
 _No pressure. Reading, sharing and contributing are already appreciated._
 </div>
 
